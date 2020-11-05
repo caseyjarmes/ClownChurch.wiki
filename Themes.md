@@ -1,0 +1,1 @@
+This map will take place in a cultist castle located in the sewers. The sewer section will feature brown water, brick walls, and wooden bridges. The castle will feature colorful, strobing spotlights, ornate glass windows, and sacrificial altars. Enemy wise, this map should feature Knights, Ogres, Fish, and a Shambler as the boss.
