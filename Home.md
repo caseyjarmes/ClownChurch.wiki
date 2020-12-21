@@ -22,3 +22,11 @@ This is the wiki for Clown Church, a Quake level created by Casey Jarmes. The pa
 * * Clown Church uses a custom WAD created by mish-mashing textures from normal quake, BulowWad2 by Dave Bullow, kdmtex by 2kell, and apoc by 2kell. Each of these WADs was downloaded from https://www.quaddicted.com/files/wads/
 * * Texturing the map went fairly smoothly; little in the map required complex texturing and I had a good grasp on how the map would look before creating it. Lighting was more difficult. Due to an odd bug, my lighting was corrupted, resulting in all lights either being red or a weird disco color. Although I did appreciate the disco lighting, I decided to fix it for more control over the map's appearance. With help from the QuakeMapping Discord, I figured out the error and fixed it
 * ![Messed up lighting](https://i.imgur.com/b1vFBsB.png)
+* * For this map, I wanted there to be strong contrast between the dark, dull sewers and the bright, colorful clown temple. I initially experimented with flashing lights and making the tunnels darker, but ultimately decided against these lighting effects, feeling that having a level with fair gameplay was more important than aesthetics.
+* * This video was filmed after preliminary texturing was completed.
+* (http://img.youtube.com/vi/AWEhbnQwHio/0.jpg)](http://www.youtube.com/watch?v=AWEhbnQwHio "Video Title")
+* **Playtesting**
+* * I did two rounds of playtesting with acquaintances of mine, one after texturing and one after lighting. The results from those playtests can be found on these pages:
+* * [Playtest 1](https://github.com/caseyjarmes/ClownChurch/wiki/December-10th-Playtesting)
+* * [Playtest 2](https://github.com/caseyjarmes/ClownChurch/wiki/December-17th-Playtesting)
+**  Watching the playtesters play the map, I realized a few errors with the map to improve on. The jump to get past the trap door was needlessly difficult, so I added a small path instead. Both playtesters got lost in the underground lake, so I added a path of ammo to steer them in the right direction. They also helped me realize that the door to the chapel should stay open after being triggered and that the elevator out of the lake needs to go back down after use.
