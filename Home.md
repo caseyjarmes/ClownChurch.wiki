@@ -13,3 +13,8 @@ This is the wiki for Clown Church, a Quake level created by Casey Jarmes. The pa
 * * Although I did not have to map out the entire level, I created topdown diagrams for the first two sections of the level, shown below:
 * * ![Sewer 1](https://i.imgur.com/u2BvHpS.png)
 * * ![Sewer 2](https://i.imgur.com/ZRDDeRQ.png)
+* **Greybox**
+* * Mapping out the level went fairly well, aside from a few hiccups. Initially, the ogres in the sewers would charge the player, fall into the rivers, and get stuck. This was fixed by making their paths larger and adding a lip around the paths.
+* * The underground lake was the most complex part of the level to map out. To create it, I first made a box and sliced it into a grid. Grabbing intersection points, I pulled them around to create an uneven wall, with the lowest vertices going further inward to create a rounded lake bottom. I then created a floor stretching beyond the walls, created a layer of water with the same dimensions above it, and incased it all in a second box to avoid leaks. It was messy, but it got the job done and kept the level from just being a box.
+* * This youtube video shows me testing out the greybox:
+* * [![Greybox](https://img.youtube.com/vi/https://www.youtube.com/watch?v=lASZ8WnhzoI&t/0.jpg)](https://www.youtube.com/watch?v=lASZ8WnhzoI&t)
