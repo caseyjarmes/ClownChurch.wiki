@@ -24,7 +24,7 @@ This is the wiki for Clown Church, a Quake level created by Casey Jarmes. The pa
 * ![Messed up lighting](https://i.imgur.com/b1vFBsB.png)
 * * For this map, I wanted there to be strong contrast between the dark, dull sewers and the bright, colorful clown temple. I initially experimented with flashing lights and making the tunnels darker, but ultimately decided against these lighting effects, feeling that having a level with fair gameplay was more important than aesthetics.
 * * This video was filmed after preliminary texturing was completed.
-* (http://img.youtube.com/vi/AWEhbnQwHio/0.jpg)](http://www.youtube.com/watch?v=AWEhbnQwHio "Video Title")
+* [![IMAGE ALT TEXT](http://img.youtube.com/vi/AWEhbnQwHio/0.jpg)](http://www.youtube.com/watch?v=YAWEhbnQwHio)
 * **Playtesting**
 * * I did two rounds of playtesting with acquaintances of mine, one after texturing and one after lighting. The results from those playtests can be found on these pages:
 * * [Playtest 1](https://github.com/caseyjarmes/ClownChurch/wiki/December-10th-Playtesting)
