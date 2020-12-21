@@ -1,6 +1,10 @@
-This is the wiki for Clown Church, a Quake level created by Casey Jarmes.
+This is the wiki for Clown Church, a Quake level created by Casey Jarmes. The pages here were written at different times during development and contain some outdated information, but could be interesting to read through if you were curious about my development process. I will try to condense all of that information the best I can on this page.
 
-* [Level Inspiration](https://github.com/caseyjarmes/ClownChurch/wiki/Themes)
-* [Enemies](https://github.com/caseyjarmes/ClownChurch/wiki/Enemies)
-* [Level Layout](https://github.com/caseyjarmes/ClownChurch/wiki/Level-Layout)
-* [Bubble Diagram](https://github.com/caseyjarmes/ClownChurch/wiki/Bubble-Diagram)
+* **Inspiration**
+* * The inspiration for this level came about when I learned TrenchBroom allows for colored lighting in Quake levels. Unsatisfied with the constant browns and greys of the base game, I decided to create a weird, garish, colorful level. I decided to make the level a circus, to better explain the colored lighting. I was unsure of how to do this properly, due to the textures available, until I played a Deathmatch level a friend created that took place in a church. Impressed with the texturing, I decided to combine the circus lighting with a temple aesthetic, creating the idea of a cult of clowns living in the sewers, similar to Stephen King's IT.
+* * To test this idea, I created a mini-map, screenshotted below.
+* * ![](https://i.imgur.com/xZ65Rr6.png)
+* **Preproduction**
+* * First, I decided upon a small group of enemies and weapons to feature in the level. For enemies, I chose Ogres (reflavored as clowns with chainsaws and exploding pies), Fiends (reflavored as circus monkeys), Rotfish (reflavored as piranhas), and a Shambler (the level's boss, reflavored as a powerful clown priest). For weapons, I decided to use the nailgun, grenade launcher, and lightning gun.
+* * Later in developement, I decided to replace the Fiends with Knights. Although I do enjoy the idea of fighting circus monkeys alongside clowns, the rivers and pits of the level do not work well with Fiends, which jump all over the map. I also replaced the lightning gun with a super nailgun, because of the water in the level.
+* * Next, I worked out a basic level layout. The player begins in a dark, grimy sewer, where they have a shootout with an ogre. Continuing through the sewer, they come across a figure eight patrolled by a pair of ogres. Past there is a door that opens up, revealing the temple. The player fights a knight on a rope bridge then climbs a staircase up to the temple as a pair of ogres rain grenades down on them.
