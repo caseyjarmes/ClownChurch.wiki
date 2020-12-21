@@ -24,9 +24,17 @@ This is the wiki for Clown Church, a Quake level created by Casey Jarmes. The pa
 * ![Messed up lighting](https://i.imgur.com/b1vFBsB.png)
 * * For this map, I wanted there to be strong contrast between the dark, dull sewers and the bright, colorful clown temple. I initially experimented with flashing lights and making the tunnels darker, but ultimately decided against these lighting effects, feeling that having a level with fair gameplay was more important than aesthetics.
 * * This video was filmed after preliminary texturing was completed.
-* [![IMAGE ALT TEXT](http://img.youtube.com/vi/AWEhbnQwHio/0.jpg)](http://www.youtube.com/watch?v=YAWEhbnQwHio)
+* [![Basic textures](http://img.youtube.com/vi/AWEhbnQwHio/0.jpg)](http://www.youtube.com/watch?v=YAWEhbnQwHio)
 * **Playtesting**
 * * I did two rounds of playtesting with acquaintances of mine, one after texturing and one after lighting. The results from those playtests can be found on these pages:
 * * [Playtest 1](https://github.com/caseyjarmes/ClownChurch/wiki/December-10th-Playtesting)
 * * [Playtest 2](https://github.com/caseyjarmes/ClownChurch/wiki/December-17th-Playtesting)
 **  Watching the playtesters play the map, I realized a few errors with the map to improve on. The jump to get past the trap door was needlessly difficult, so I added a small path instead. Both playtesters got lost in the underground lake, so I added a path of ammo to steer them in the right direction. They also helped me realize that the door to the chapel should stay open after being triggered and that the elevator out of the lake needs to go back down after use.
+* **Finalized Map**
+* The map can be downloaded from the main Github page. Below are some screenshots from the finished map.
+* ![](https://i.imgur.com/9OQbY3M.png)
+* ![](https://i.imgur.com/mzyeMxj.png)
+* ![](https://i.imgur.com/uju81WB.png)
+* ![](https://i.imgur.com/Bepa4vX.png)
+* * Finally, this video shows a complete commentated playthrough of the map:
+* 
