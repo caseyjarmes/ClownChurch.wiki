@@ -37,4 +37,4 @@ This is the wiki for Clown Church, a Quake level created by Casey Jarmes. The pa
 * ![](https://i.imgur.com/uju81WB.png)
 * ![](https://i.imgur.com/Bepa4vX.png)
 * * Finally, this video shows a complete commentated playthrough of the map:
-* 
+* https://www.youtube.com/watch?v=a5f5sEcgsOA
